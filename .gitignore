@@ -1,0 +1,12 @@
+# Foundry
+cache/
+out/
+broadcast/
+
+# Secrets
+.env
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
